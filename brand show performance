@@ -1,0 +1,112 @@
+
+# Brand Performance
+
+### Dashboard Link : https://app.powerbi.com/Redirect?action=OpenApp&appId=4421ba59-3602-46d0-8a5a-a9a09ef9f786&ctid=f677a353-8aab-4e6f-8d07-9f5795d438c3&experience=power-bi
+
+🧠 Inside BI Solution Private Limited – Brand Performance Dashboard
+
+A comprehensive Business Intelligence dashboard providing an analytical view of brand performance across sales, discounts, profits, and product variety.
+This dashboard empowers decision-makers to identify growth opportunities, pricing strategies, and portfolio strengths.
+
+📊 Dashboard Overview
+
+This visualization provides multiple perspectives on brand performance metrics, segmented into key analytical views:
+
+Discount Analysis
+
+Profitability Analysis
+
+Variety (Product Range) Analysis
+
+Sales Price Comparison
+
+Each chart reveals a different dimension of brand performance, supporting both strategic and tactical decision-making.
+
+🔹 Top 5 Brands by Average Discount %
+
+Insight: Highlights the brands offering the highest average discounts.
+
+Observation:
+
+The Indian Garage Co leads with an average discount of 72.37%, indicating aggressive discounting strategies, possibly to boost sales volume.
+
+Other notable brands include British Club, The Bear House, and U.S. Polo Assn.
+
+Interpretation:
+High discounts can increase short-term sales but may reduce profit margins if not managed strategically.
+
+🔹 Top 5 Brands by Highest Average Profit %
+
+Insight: Ranks brands based on average profit percentage.
+
+Observation:
+
+U.S. Polo Assn. achieves the highest profit margin (9.66%), followed by The Indian Garage Co and British Club.
+
+Interpretation:
+These brands maintain strong profitability, suggesting balanced pricing strategies and efficient cost control.
+
+🔹 Top 5 Brands by Highest Number of Varieties
+
+Insight: Measures brand diversity through the number of unique product varieties.
+
+Observation:
+
+The Indian Garage Co dominates with 51 varieties (22.87%), followed by U.S. Polo Assn. with 44.
+
+Interpretation:
+Brands offering more variety appeal to broader customer segments but must manage inventory complexity efficiently.
+
+🔹 Top 5 Brands by Highest Average Sales Price
+
+Insight: Highlights premium-priced brands based on average sale price per unit.
+
+Observation:
+
+Armani Exchange leads at ₹6.1K, followed by Brooks Brothers and Terra Luna.
+
+Interpretation:
+High sale prices indicate premium positioning or luxury branding, focusing on margin over volume.
+
+🔹 Bottom 5 Brands by Average Profit %
+
+Insight: Identifies brands with lowest profitability to uncover inefficiencies or pricing issues.
+
+Observation:
+
+Van Heusen, Indian Terrain, and Deaim show profit percentages around 7–22%, signaling weak margins.
+
+Interpretation:
+These brands might face over-discounting, high costs, or weak market demand — requiring strategic review.
+
+🧾 Summary of Key Learnings
+Metric	High Performer	Low Performer	Business Implication
+Average Discount %	The Indian Garage Co	–	Aggressive promotions driving volume
+Average Profit %	U.S. Polo Assn.	Van Heusen	Strong pricing control improves margins
+Product Variety	The Indian Garage Co	–	Broad range increases reach
+Average Sales Price	Armani Exchange	Kingdom of White	Premium brands sustain higher ticket size
+🧩 Purpose of the Dashboard
+
+This dashboard enables:
+
+🔍 Performance benchmarking across brands
+
+💰 Profitability and pricing analysis
+
+🎯 Inventory and product mix optimization
+
+📈 Strategic decision-making support for marketing and merchandising teams
+
+🪄 Tech Stack & Tools Used
+
+Data Source: Sales & brand transaction data
+
+Tool: Microsoft Power BI
+
+Visualization Type: Bar charts, pie charts, and area charts
+
+Metrics Used: Discount %, Profit %, Average Sale Price, Product Variety
+
+🧠 Final Thought
+
+This BI report transforms raw sales and pricing data into actionable business intelligence, providing clarity on which brands to promote, optimize, or reposition for sustainable growth.
